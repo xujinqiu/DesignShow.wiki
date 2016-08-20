@@ -1,2 +1,8 @@
 欢迎访问我的作品： 
-- [我的简历基本信息](https://github.com/xujinqiu/DesignShow/wiki/%E6%88%91%E7%9A%84%E7%AE%80%E5%8E%86)
+- [关于我](https://github.com/xujinqiu/DesignShow/wiki/%E6%88%91%E7%9A%84%E7%AE%80%E5%8E%86)
+
+- [图标设计](https://github.com/xujinqiu/DesignShow/wiki/%E5%9B%BE%E6%A0%87%E8%AE%BE%E8%AE%A1)
+
+- [界面设计](https://github.com/xujinqiu/DesignShow/wiki/%E7%95%8C%E9%9D%A2%E8%AE%BE%E8%AE%A1)
+
+- [我的手绘](https://github.com/xujinqiu/DesignShow/wiki/%E6%88%91%E7%9A%84%E6%89%8B%E7%BB%98)
